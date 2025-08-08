@@ -1,0 +1,14 @@
+nav{
+    font-size:larger;
+    background-color: white;
+}
+footer{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color:#eeeeee;
+  color: white;
+  text-align: center;
+  color: black;
+}
